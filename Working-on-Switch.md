@@ -58,7 +58,7 @@ To run your app on the Switch, you need the Atmosphere CFW and then all your `nr
 
 ### Debugging via USB
 
-Debugging Switch homebrews is not an easy task, so we have a flag that activates output over USB. You need to compile raylib activating the flag `NX_USB_DEBUGGER` in `config.h`. Then any applications compiled using this raylib build will wait for an USB connection to run.
+Debugging Switch homebrews is not an easy task, so we have a flag that activates output over USB. You need to compile raylib activating the flag `NX_USB_DEBUGGER`. Then any applications compiled using this raylib build will wait for an USB connection to run.
 
 **Linux/OSX:**
 
