@@ -56,6 +56,10 @@ You can use the Switch emulator, not all features are implemented but it can be 
 
 To run your app on the Switch, you need the Atmosphere CFW and then all your `nro` generated files and resources must be saved on the `/switch` folder of your SD card.
 
+### Creating your switch project
+
+You can find a switch template for raylib [here](https://github.com/lucaskyer/raylib-nx/tree/master/projects/switch-nx), its using the dekvitPro makefile with raylib required changes. Just run `make` to create the `nro` file.
+
 ### Debugging via USB
 
 Debugging Switch homebrews is not an easy task, so we have a flag that activates output over USB. You need to compile raylib activating the flag `NX_USB_DEBUGGER`. Then any applications compiled using this raylib build will wait for an USB connection to run.
