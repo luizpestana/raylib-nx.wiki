@@ -15,11 +15,11 @@ Having docker service running in your machine, to get a fully devkit environment
 
 **Linux/OSX:**
 ```
-docker run -it --entrypoint /bin/bash --name=switchdev --volume=/home/luizp:/home devkitpro/devkita64
+docker run -it --entrypoint /bin/bash --name=switchdev --volume=/home/lucaskyer:/home devkitpro/devkita64
 ```
 **Windows**
 ```
-docker run -it --entrypoint /bin/bash --name=switchdev --volume=/c/Users/luizp:/home devkitpro/devkita64
+docker run -it --entrypoint /bin/bash --name=switchdev --volume=/c/Users/lucaskyer:/home devkitpro/devkita64
 ```
 
 If you need another window, you can run the command:
