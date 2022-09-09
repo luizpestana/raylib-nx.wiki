@@ -22,6 +22,11 @@ docker run -it --entrypoint /bin/bash --name=switchdev --volume=/home/lucaskyer:
 docker run -it --entrypoint /bin/bash --name=switchdev --volume=/c/Users/lucaskyer:/home devkitpro/devkita64
 ```
 
+When you stop the container, you can restart using the command:
+```
+docker start switchdev
+```
+
 If you need another window, you can run the command:
 ```
 docker exec -it -t switchdev /bin/bash
