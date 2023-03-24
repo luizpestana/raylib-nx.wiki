@@ -11,15 +11,15 @@ There are two options to get the devkit environment:
 
 _If you chose to setup the devkit in your OS, you can skip this part._
 
-Having docker service running in your machine, to get a fully devkit environment, you just need to run the command (replace **luizp** by your username):
+Having docker service running in your machine, to get a fully devkit environment, you just need to run the command:
 
 **Linux/OSX:**
 ```
-docker run -it --entrypoint /bin/bash --name=switchdev --volume=/home/lucaskyer:/home devkitpro/devkita64
+docker run -it --entrypoint /bin/bash --name=switchdev --volume=/home:/home devkitpro/devkita64
 ```
 **Windows**
 ```
-docker run -it --entrypoint /bin/bash --name=switchdev --volume=/c/Users/lucaskyer:/home devkitpro/devkita64
+docker run -it --entrypoint /bin/bash --name=switchdev --volume=/c/Users:/home devkitpro/devkita64
 ```
 
 When you stop the container, you can restart using the command:
@@ -41,16 +41,16 @@ Any file in your home directory can be accessed in /home inside the docker machi
 
 ### Compiling raylib source code
 
-Git clone this repository in your home directory, using your OS or inside the docker (it includes the git), so in docker it can be accessed by the path `/home/raylib`.
+Git clone this repository in your home directory, using your OS or inside the docker (it includes the git), so in docker it can be accessed by the path `/home/[username]/raylib-nx`.
 
-Just navigate to `raylib/src` directory and run:
+Just navigate to `raylib-nx/src` directory and run:
 ```
 make PLATFORM=PLATFORM_NX
 ```
 
 ### Compiling raylib examples
 
-Just move to folder `raylib/examples` and run:
+Just move to folder `raylib-nx/examples` and run:
 ```
 make PLATFORM=PLATFORM_NX
 ```
@@ -63,7 +63,7 @@ To run your app on the Switch, you need the Atmosphere CFW and then all your `nr
 
 ### Creating your switch project
 
-You can find a switch template for raylib [here](https://github.com/lucaskyer/raylib-nx/tree/master/projects/switch-nx), its using the dekvitPro makefile with raylib required changes. Just run `make` to create the `nro` file.
+You can find a switch template for raylib [here](https://github.com/luizpestana/raylib-nx/tree/master/projects/switch-nx), its using the dekvitPro makefile with raylib required changes. Just run `make` to create the `nro` file.
 
 ### Debugging via USB
 
