@@ -13,28 +13,22 @@ _If you chose to setup the devkit in your OS, you can skip this part._
 
 Having docker service running in your machine, to get a fully devkit environment, you just need to run the command:
 
-**Linux/OSX:**
+**Linux:**
 ```
-docker run -it --entrypoint /bin/bash --name=switchdev --volume=/home:/home devkitpro/devkita64
+docker run -it --rm --entrypoint /bin/bash --name=switchdev --volume=/home:/home devkitpro/devkita64
+```
+**OSX:**
+```
+docker run -it --rm --entrypoint /bin/bash --name=switchdev --volume=/Users:/home devkitpro/devkita64
 ```
 **Windows**
 ```
-docker run -it --entrypoint /bin/bash --name=switchdev --volume=/c/Users:/home devkitpro/devkita64
-```
-
-When you stop the container, you can restart using the command:
-```
-docker start switchdev
+docker run -it --rm --entrypoint /bin/bash --name=switchdev --volume=/c/Users:/home devkitpro/devkita64
 ```
 
 If you need another window, you can run the command:
 ```
 docker exec -it -t switchdev /bin/bash
-```
-
-You can remove the container anytime running:
-```
-docker container rm switchdev
 ```
 
 Any file in your home directory can be accessed in /home inside the docker machine.
