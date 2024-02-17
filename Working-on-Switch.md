@@ -49,6 +49,17 @@ Just move to folder `raylib-nx/examples` and run:
 make PLATFORM=PLATFORM_NX
 ```
 
+### Alternatively you can now compile raylib and examples using Cmake:
+
+On the raylib-nx root folder:
+```
+/opt/devkitpro/portlibs/switch/bin/aarch64-none-elf-cmake -DPLATFORM=NX -DCMAKE_BUILD_TYPE=Release -S . -B cmake-build-switch
+```
+```
+cmake --build cmake-build-switch
+```
+You can add the parameter `-DBUILD_EXAMPLES=OFF` to build only the library.
+
 ### Running raylib examples
 
 You can use the Switch emulator, not all features are implemented but it can be useful to fast test your code, download it [here](https://yuzu-emu.org/) and open the `nro` generated file.
